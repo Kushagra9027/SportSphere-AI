@@ -16,7 +16,7 @@ function Home() {
     const [news, setNews] = useState([]);
 
     useEffect(() => {
-        api.get("/sports-news")
+        api.get("/news/sports-news")
             .then((res) => {
                 setNews(res.data.news || []);
             })
@@ -24,6 +24,7 @@ function Home() {
                 console.log(err);
             });
     }, []);
+
 
     return (
         <div

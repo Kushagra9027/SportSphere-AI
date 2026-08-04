@@ -45,19 +45,19 @@ function Prediction() {
 
     useEffect(() => {
         api
-            .get("/teams")
+            .get("/prediction/teams")
             .then((res) => setTeams(res.data))
             .catch((err) => console.log(err));
 
         api
-            .get("/venues")
+            .get("/prediction/venues")
             .then((res) => setVenues(res.data))
             .catch((err) => console.log(err));
     }, []);
 
     const handlePredict = async () => {
         try {
-            const res = await api.get("/predict-match", {
+            const res = await api.get("/prediction/predict-match", {
                 params: {
                     batting_team: battingTeam,
                     bowling_team: bowlingTeam,
@@ -74,6 +74,7 @@ function Prediction() {
             alert("Prediction Failed");
         }
     };
+
 
     return (
         <div
