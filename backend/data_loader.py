@@ -30,3 +30,24 @@ with open(BASE_DIR / "ml_models/target_encoder.pkl", "rb") as f:
 
 with open(BASE_DIR / "ml_models/team_strength.pkl", "rb") as f:
     team_strength = pickle.load(f)
+
+players = sorted(
+    pd.concat([
+        df["batter"],
+        df["bowler"]
+    ]).dropna().unique().tolist()
+)
+
+teams = sorted(
+    df["batting_team"]
+    .dropna()
+    .unique()
+    .tolist()
+)
+
+venues = sorted(
+    df["venue"]
+    .dropna()
+    .unique()
+    .tolist()
+)

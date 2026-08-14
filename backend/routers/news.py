@@ -1,6 +1,6 @@
 from fastapi import APIRouter
-import services.news_service as service
-from schemas.news import NewsResponse
+import backend.services.news_service as service
+from backend.schemas.news import NewsResponse
 
 router = APIRouter()
 

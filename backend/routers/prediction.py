@@ -1,8 +1,8 @@
 from fastapi import APIRouter
 from typing import List
-import services.prediction_service as pred_service
-import services.analytics_service as analytics_service
-from schemas.prediction import PredictionResponse, ModelInfoResponse
+import backend.services.prediction_service as pred_service
+import backend.services.analytics_service as analytics_service
+from backend.schemas.prediction import PredictionResponse, ModelInfoResponse
 
 router = APIRouter()
 

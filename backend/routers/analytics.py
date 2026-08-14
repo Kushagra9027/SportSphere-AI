@@ -1,7 +1,7 @@
 from fastapi import APIRouter, HTTPException
 from typing import Dict, List
-import services.analytics_service as service
-from schemas.analytics import (
+from backend.services import analytics_service as service
+from backend.schemas.analytics import (
     MatchCountResponse,
     PlayerSummaryResponse,
     VenueDetailsResponse,

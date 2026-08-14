@@ -1,9 +1,9 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from routers.analytics import router as analytics_router
-from routers.prediction import router as prediction_router
-from routers.news import router as news_router
-from routers.chat import router as chat_router
+from backend.routers.analytics import router as analytics_router
+from backend.routers.prediction import router as prediction_router
+from backend.routers.news import router as news_router
+from backend.routers.chat import router as chat_router
 
 app = FastAPI(title="SportSphere AI", version="2.0.0")
 

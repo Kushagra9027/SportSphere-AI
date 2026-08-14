@@ -1,6 +1,6 @@
 from typing import Dict, Any, Tuple
 import pandas as pd
-from data_loader import feature_df, model, encoders, target_encoder
+from backend.data_loader import feature_df, model, encoders, target_encoder
 
 def get_team_strength(team: str) -> float:
     """Calculates team strength based on historical win percentage in match features."""
